@@ -1,0 +1,190 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbfcfb, #121715);
+  --text: light-dark(#17211d, #e6ece9);
+  --muted: light-dark(#5a6862, #9aa8a2);
+  --line: light-dark(#c6d0cb, #3a4742);
+  --field: light-dark(#ffffff, #1a211e);
+  --accent: light-dark(#1f5c4d, #8fd0bc);
+  --on-accent: light-dark(#ffffff, #10231d);
+  --error: light-dark(#a8321f, #f2a093);
+  font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+h1 {
+  margin: 0;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+a,
+.link {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  margin: 0;
+  color: var(--error);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.wordmark {
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home {
+  padding-top: clamp(3rem, 14vh, 8rem);
+}
+
+.home h1 {
+  max-width: 14em;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.home p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin: 2.5rem 0 0;
+}
+
+.home dl {
+  display: grid;
+  gap: 1rem;
+  margin: 2.5rem 0 0;
+}
+
+.home dt {
+  color: var(--muted);
+}
+
+.home dd {
+  margin: 0;
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.auth {
+  max-width: 22rem;
+  margin: clamp(2rem, 10vh, 6rem) auto 0;
+}
+
+.auth h1 {
+  font-size: 1.75rem;
+}
+
+.auth form {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.75rem 0;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--field);
+  color: inherit;
+  /* 16px or larger keeps iOS Safari from zooming in on focus. */
+  font: inherit;
+}
+
+.notice {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding-top: clamp(3rem, 14vh, 8rem);
+}
+
+.notice p {
+  margin: 0;
+}
